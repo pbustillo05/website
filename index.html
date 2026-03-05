@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Pablo – Pablo | Mathematics</title>
+<title>Pablo Bustillo Vazquex – Pablo Bustillo Vazquez</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -20,7 +20,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -36,10 +56,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-4d9afe2b8d18ee9fa5d0d57b5ed4214d.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-5b4ad623e5705c0698d39aec6f10cf02.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-afa37c5c79185640b9c231024f4fe5ea.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7b59f535f4be280c95e9d201c1713015.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-afa37c5c79185640b9c231024f4fe5ea.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -101,7 +125,169 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -109,7 +295,7 @@ window.Quarto = {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Pablo | Mathematics</span>
+    <span class="navbar-title">Pablo Bustillo Vazquez</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -123,24 +309,29 @@ window.Quarto = {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./blog.html"> 
-<span class="menu-text">Projects &amp; Blog</span></a>
+<span class="menu-text">Projects</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/yourusername"> <i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/pbustillo05"> <i class="bi bi-github" role="img">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="mailto:your.email@northwestern.edu"> <i class="bi bi-envelope" role="img">
+    <a class="nav-link" href="mailto:pbustillo@u.northwestern.edu"> <i class="bi bi-envelope" role="img">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
     </nav>
@@ -161,11 +352,11 @@ window.Quarto = {
 <!-- main -->
 <div class="quarto-about-trestles">
   <div class="about-entity">
-    <img src="profile.jpg" class="about-image
+    <img src="profile.jpeg" class="about-image
   rounded " style="width: 20em;">
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Pablo</h1>
+<h1 class="title">Pablo Bustillo Vazquex</h1>
 </div>
 <div class="quarto-title-meta">
   </div>
@@ -179,28 +370,54 @@ window.Quarto = {
   </div>
   <div class="about-contents"><main class="content" id="quarto-document-content">
 
-<p>I am a PhD student in Mathematics at Northwestern University.</p>
-<p>My research primarily focuses on higher category theory, homotopy type theory, and topological quantum field theory (TQFT). I am particularly interested in the formal structures underlying these fields and their applications.</p>
+
+<p>I am a PhD student in Mathematics at Northwestern University. My research primarily focuses on higher category theory, homotopy type theory, and topological quantum field theory (TQFT).</p>
 <section id="education" class="level2">
 <h2 data-anchor-id="education">Education</h2>
-<p><strong>Northwestern University</strong> | Chicago, IL PhD in Mathematics | Expected 2026</p>
-<p><strong>École Normale Supérieure (ENS)</strong> | Paris, France Mathematics | Major (Ranked 1st in entrance examination)</p>
+<p><strong>Northwestern University</strong> | Chicago, IL | <em>PhD</em> in Mathematics | 2022 - (expected) 2027</p>
+<p><strong>University of Cambridge</strong> | Cambridge, UK | <em>MASt</em> in Pure Mathematics (Part III) | 2019 - 2020</p>
+<p><strong>École Normale Supérieure (ENS)</strong> | Paris, France | <em>Diplôme de l’ENS</em> in Mathematics and Physics, <em>Bachelor</em>’s in Mathematics, <em>Bachelor</em>’s in Physics | 2017-2022</p>
+<p>Résumé available on request.</p>
 </section>
 <section id="research-interests" class="level2">
 <h2 data-anchor-id="research-interests">Research Interests</h2>
 <ul>
-<li><span class="math inline">\((\infty,n)\)</span>-categories</li>
-<li>Topological Quantum Field Theories</li>
-<li>AI and Manifold Learning</li>
+<li><strong><span class="math inline">\((\infty,n)\)</span>-Categories with Adjoints:</strong> Since Baez-Dolan <span class="citation" data-cites="BD95">(<a href="#ref-BD95" role="doc-biblioref">Baez and Dolan 1995</a>)</span> first formulated the Cobordism Hypothesis, a great deal of research has focused on formalizing the theory of <span class="math inline">\((\infty,n)\)</span>-categories with adjoints. In 2009, Lurie <span class="citation" data-cites="Lur09a">(<a href="#ref-Lur09a" role="doc-biblioref">Lurie 2009</a>)</span> sketched a proof of this Hypothesis which opened many directions of research. In a recent paper, I prove a statement first claimed by Lurie in this paper, and later formalized as a conjecture in <span class="citation" data-cites="BJSS21">(<a href="#ref-BJSS21" role="doc-biblioref">Brochier et al. 2021</a>)</span>, which characterizes the <span class="math inline">\(\mathcal{E}_n\)</span>-algebras which form <span class="math inline">\((n+1)\)</span>-dimensional TQFTs and those that form invertible TQFTs.</li>
+<li><strong>Manifold Topology:</strong> TQFTs can be seen as a universal way to build topological invariants of manifolds. A lot of my work revolve around understanding how manifold topology interact with algebra.</li>
+<li><strong>Statistical Manifold Learning and the AI ‘Black Box’:</strong> In recent work, I am studying how to design spectral statistical estimators of geometric properties of manifolds and stratified manifolds (such as scalar curvature, stratifications,…). The design of these estimators is tied to the memory and compute limits of modern GPUs. Studying Large Language Models setting offers interesting new order of magnitudes compared to usual applications of Manifold Learning, such as DNA or image analysis: ability to generate as many data points as desired, very high external dimensions,… This changes the landscape of what is feasible and computable as a statisical estimator. This work aims to fill this gab by pushing towards estimating higher order geometric properties.</li>
 </ul>
 
 
+
 </section>
-</main></div>
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-BD95" class="csl-entry" role="listitem">
+Baez, John C., and James Dolan. 1995. <span>“Higher‐<span>D</span>imensional <span>A</span>lgebra and <span>T</span>opological <span>Q</span>uantum <span>F</span>ield <span>T</span>heory.”</span> <em>Journal of Mathematical Physics</em> 36 (11): 6073–6105. <a href="https://doi.org/10.1063/1.531236">https://doi.org/10.1063/1.531236</a>.
+</div>
+<div id="ref-BJSS21" class="csl-entry" role="listitem">
+Brochier, Adrien, David Jordan, Pavel Safronov, and Noah Snyder. 2021. <span>“Invertible <span>B</span>raided <span>T</span>ensor <span>C</span>ategories.”</span> <em>Algebraic <span>&amp;</span>; Geometric Topology</em> 21 (4): 2107–40. https://doi.org/<a href="https://doi.org/10.2140/agt.2021.21.2107">https://doi.org/10.2140/agt.2021.21.2107</a>.
+</div>
+<div id="ref-Lur09a" class="csl-entry" role="listitem">
+Lurie, Jacob. 2009. <span>“On the <span>C</span>lassification of <span>T</span>opological <span>F</span>ield <span>T</span>heories.”</span> <a href="https://arxiv.org/abs/0905.0465">https://arxiv.org/abs/0905.0465</a>.
+</div>
+</div></section></div></main></div>
 </div>
  <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -265,7 +482,7 @@ window.Quarto = {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/pbustillo05\.github\.io\/website\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
