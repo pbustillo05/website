@@ -3,25 +3,27 @@ title: "Research"
 bibliography: references.bib
 ---
 
+## Active Projects
+
+### Higher Brauer Groups
+Invertible TQFTs valued in $\mathcal{V}$ can be arranged in a spectrum.
+When $\mathcal{V}$ takes values in a reasonnable family of symmetric monoïdal categories ($R$-modules for $R$ a ring spectrum, Gestalten,...), we get a sheaf of spectrum.
+Similarly to [@AG14], one would hope to show a *local triviality* of this sheaf and to compute its values through descent.
+Focusing mostly on invertible $(\infty,2)$-categories as a starting point, I am working on extending these methods.
+
+### Univalent Bordism Categories
+The usual definitions of $(\infty,n)$-categories of bordisms are not univalent.
+I am working on constructing their univalent completion explicitly.
+Assuming the Cobordism Hypothesis, this construction should prove that the space of automorphism of the theory of $(\infty,n)$-categories with adjoints is $\mathbf{PL}(n)$.
+
+### Spectral Statistical Manifold Learning and LLMs
+(Joint work with A. Karmakar)
+Starting from a set of sampled datapoints lying close to a (stratified) manifold,
+we are designing GPU-friendly approximation to the eigenspectrum of the Laplace-Beltrami operator using variable-bandwith kernels.
+Using these sepctrum, we are designing estimators to probe the geometry of the underlying space.
+This pipeline is then applied to the study of LLM activation vectors.
+
 ## Papers & Preprints
-
-**The Three F's for Bicategories I: Localization by Fractions is Exact** | Joint work with D. Pronk and M. Szyld | [Download PDF](pdfs/three_Fs.pdf){.btn .btn-primary .btn-sm role="button"} [arXiv:2112.00205](https://arxiv.org/abs/2112.00205)  
-
-> *Abstract:* We study the interaction between the notions of filteredness, fractions and fibrations in the theory of bicategories, generalizing classical results for categories.
-We give an explicit formula for filtered pseudo-colimits of categories indexed by a bicategory, and we use it to compute the hom-categories of a bicategory of fractions.
-As a consequence, we show that the canonical pseudo-functor into a bicategory of fractions is exact.
-
-<details>
-  <summary class="pdf-toggle">Show PDF Preview</summary>
-  <object 
-    data="pdfs/three_Fs.pdf#view=FitH&scrollbar=0&toolbar=1" 
-    type="application/pdf" 
-    width="100%" 
-    height="800px">
-    <p>It appears you don't have a PDF plugin for this browser. 
-       No biggie, you can <a href="pdfs/three_Fs.pdf">click here to download the PDF file.</a></p>
-  </object>
-</details>
 
 **Fully-Dualizable and Invertible $\mathcal{E}_n$-Algebras**
 [Download PDF](pdfs/alpha.pdf){.btn .btn-primary .btn-sm role="button"}
@@ -42,21 +44,28 @@ In other words, we characterize those $\mathcal{E}_n$-algebras which give rise t
   </object>
 </details>
 
-## Active Projects
+**The Three F's for Bicategories I: Localization by Fractions is Exact** | Joint work with D. Pronk and M. Szyld | [Download PDF](pdfs/three_Fs.pdf){.btn .btn-primary .btn-sm role="button"} [arXiv:2112.00205](https://arxiv.org/abs/2112.00205)  
 
-### Higher Brauer Groups
+> *Abstract:* We study the interaction between the notions of filteredness, fractions and fibrations in the theory of bicategories, generalizing classical results for categories.
+We give an explicit formula for filtered pseudo-colimits of categories indexed by a bicategory, and we use it to compute the hom-categories of a bicategory of fractions.
+As a consequence, we show that the canonical pseudo-functor into a bicategory of fractions is exact.
 
-### Univalent Bordism Categories
+<details>
+  <summary class="pdf-toggle">Show PDF Preview</summary>
+  <object 
+    data="pdfs/three_Fs.pdf#view=FitH&scrollbar=0&toolbar=1" 
+    type="application/pdf" 
+    width="100%" 
+    height="800px">
+    <p>It appears you don't have a PDF plugin for this browser. 
+       No biggie, you can <a href="pdfs/three_Fs.pdf">click here to download the PDF file.</a></p>
+  </object>
+</details>
 
-### Spectral Statistical Manifold Learning and LLMs
-(Joint work with A. Karmakar)
-Starting from a set of sampled datapoints lying close to a (stratified) manifold,
-we are designing GPU-friendly approximation to the eigenspectrum of the Laplace-Beltrami operator using variable-bandwith kernels.
-Using these sepctrum, we are designing estimators to probe the geometry of the underlying space.
-This pipeline is then applied to the study of LLM activation vectors.
-
+<!--
 ## Past Projects and Miscelleanous Notes
 
 ### A Coherence Theorem for $(1,1)$-Calculus of Fractions
 
 ### Notes on the Microflexible h-Principle and Localizations of Cobordism Categories
+-->

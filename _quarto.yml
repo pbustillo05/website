@@ -12,10 +12,18 @@ website:
       - href: blog.qmd
         text: Projects
     right:
+      - icon: linkedin
+        href: www.linkedin.com/in/pablo-bustillo-vazquez
+        aria-label: LinkedIn
+      - text: "<img src='images/imo.gif' style='height:1.1em; width:auto; vertical-align:middle; margin-bottom:3px;' alt='IMO Logo'>"
+        href: https://www.imo-official.org/participant_r.aspx?id=25008
+        aria-label: IMO Results
       - icon: github
         href: https://github.com/pbustillo05
+        aria-label: GitHub
       - icon: envelope
         href: mailto:pbustillo@u.northwestern.edu
+        aria-label: Email
 
 format:
   html:
