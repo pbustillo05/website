@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Projects & Miscellany",
+    "section": "",
+    "text": "No matching items"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Pablo",
+    "section": "",
+    "text": "I am a PhD student in Mathematics at Northwestern University.\nMy research primarily focuses on higher category theory, homotopy type theory, and topological quantum field theory (TQFT). I am particularly interested in the formal structures underlying these fields and their applications."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Pablo",
+    "section": "Education",
+    "text": "Education\nNorthwestern University | Chicago, IL PhD in Mathematics | Expected 2026\nÉcole Normale Supérieure (ENS) | Paris, France Mathematics | Major (Ranked 1st in entrance examination)"
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Pablo",
+    "section": "Research Interests",
+    "text": "Research Interests\n\n\\((\\infty,n)\\)-categories\nTopological Quantum Field Theories\nAI and Manifold Learning"
+  }
+]
