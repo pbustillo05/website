@@ -1,0 +1,62 @@
+---
+title: "Research"
+bibliography: references.bib
+---
+
+## Papers & Preprints
+
+**The Three F's for Bicategories I: Localization by Fractions is Exact** | Joint work with D. Pronk and M. Szyld | [Download PDF](pdfs/three_Fs.pdf){.btn .btn-primary .btn-sm role="button"} [arXiv:2112.00205](https://arxiv.org/abs/2112.00205)  
+
+> *Abstract:* We study the interaction between the notions of filteredness, fractions and fibrations in the theory of bicategories, generalizing classical results for categories.
+We give an explicit formula for filtered pseudo-colimits of categories indexed by a bicategory, and we use it to compute the hom-categories of a bicategory of fractions.
+As a consequence, we show that the canonical pseudo-functor into a bicategory of fractions is exact.
+
+<details>
+  <summary class="pdf-toggle">Show PDF Preview</summary>
+  <object 
+    data="pdfs/three_Fs.pdf#view=FitH&scrollbar=0&toolbar=1" 
+    type="application/pdf" 
+    width="100%" 
+    height="800px">
+    <p>It appears you don't have a PDF plugin for this browser. 
+       No biggie, you can <a href="pdfs/three_Fs.pdf">click here to download the PDF file.</a></p>
+  </object>
+</details>
+
+**Fully-Dualizable and Invertible $\mathcal{E}_n$-Algebras**
+[Download PDF](pdfs/alpha.pdf){.btn .btn-primary .btn-sm role="button"}
+
+> *Abstract:* We prove a conjecture of Brochier, Jordan, Safronov, and Snyder [@BJSS21], first formulated by Lurie [@Lur09a],
+characterizing fully-dualizable and invertible $\mathcal{E}_n$-algebras viewed as objects in the higher Morita category $\mathbf{Mor}_n(\mathcal{V})$ [@Lur09a; @Sch14; @Hau17; @Hau23].
+In other words, we characterize those $\mathcal{E}_n$-algebras which give rise to $(n+1)$-dimensional topological quantum field theories (TQFT), and those which give rise to invertible theories.
+
+<details>
+  <summary class="pdf-toggle">Show PDF Preview</summary>
+  <object 
+    data="pdfs/alpha.pdf#view=FitH&scrollbar=0&toolbar=1" 
+    type="application/pdf" 
+    width="100%" 
+    height="800px">
+    <p>It appears you don't have a PDF plugin for this browser. 
+       No biggie, you can <a href="pdfs/alpha.pdf">click here to download the PDF file.</a></p>
+  </object>
+</details>
+
+## Active Projects
+
+### Higher Brauer Groups
+
+### Univalent Bordism Categories
+
+### Spectral Statistical Manifold Learning and LLMs
+(Joint work with A. Karmakar)
+Starting from a set of sampled datapoints lying close to a (stratified) manifold,
+we are designing GPU-friendly approximation to the eigenspectrum of the Laplace-Beltrami operator using variable-bandwith kernels.
+Using these sepctrum, we are designing estimators to probe the geometry of the underlying space.
+This pipeline is then applied to the study of LLM activation vectors.
+
+## Past Projects and Miscelleanous Notes
+
+### A Coherence Theorem for $(1,1)$-Calculus of Fractions
+
+### Notes on the Microflexible h-Principle and Localizations of Cobordism Categories

@@ -1,28 +1,41 @@
 ---
-title: "Pablo"
-image: profile.jpg # Add a photo of yourself to the root folder named profile.jpg
+title: "Pablo Bustillo Vazquex"
+image: profile.jpeg
 about:
   template: trestles
   links:
     - icon: github
       text: Github
       href: https://github.com/pbustillo05
+bibliography: references.bib
 ---
 
 I am a PhD student in Mathematics at Northwestern University. 
-
-My research primarily focuses on higher category theory, homotopy type theory, and topological quantum field theory (TQFT). I am particularly interested in the formal structures underlying these fields and their applications. 
+My research primarily focuses on higher category theory, homotopy type theory, and topological quantum field theory (TQFT). 
 
 ## Education
 
-**Northwestern University** | Chicago, IL
-PhD in Mathematics | Expected 2026
+**Northwestern University** | Chicago, IL | *PhD* in Mathematics | 2022 - (expected) 2027
 
-**École Normale Supérieure (ENS)** | Paris, France
-Mathematics | Major (Ranked 1st in entrance examination)
+**University of Cambridge** | Cambridge, UK | *MASt* in Pure Mathematics (Part III) | 2019 - 2020
+
+**École Normale Supérieure (ENS)** | Paris, France | *Diplôme de l'ENS* in Mathematics and Physics, *Bachelor*'s in Mathematics, *Bachelor*'s in Physics | 2017-2022
+
+Résumé available on request.
 
 ## Research Interests
 
-* $(\infty,n)$-categories
-* Topological Quantum Field Theories
-* AI and Manifold Learning
+* **$(\infty,n)$-Categories with Adjoints:**
+  Since Baez-Dolan [@BD95] first formulated the Cobordism Hypothesis, a great deal of research has focused on formalizing the theory of $(\infty,n)$-categories with adjoints.
+  In 2009, Lurie [@Lur09a] sketched a proof of this Hypothesis which opened many directions of research.
+  In a recent paper, I prove a statement first claimed by Lurie in this paper, and later formalized as a conjecture in [@BJSS21], which characterizes the $\mathcal{E}_n$-algebras which form $(n+1)$-dimensional TQFTs and those that form invertible TQFTs.
+* **Manifold Topology:**
+  TQFTs can be seen as a universal way to build topological invariants of manifolds.
+  A lot of my work revolve around understanding how manifold topology interact with algebra.
+* **Statistical Manifold Learning and the AI 'Black Box':**
+  In recent work, I am studying how to design spectral statistical estimators of geometric properties of manifolds and stratified manifolds (such as scalar curvature, stratifications,...).
+  The design of these estimators is tied to the memory and compute limits of modern GPUs.
+  Studying Large Language Models setting offers interesting new order of magnitudes compared to usual applications of  Manifold Learning, such as DNA or image analysis:
+    ability to generate as many data points as desired, very high external dimensions,...
+  This changes the landscape of what is feasible and computable as a statisical estimator.
+  This work aims to fill this gab by pushing towards estimating higher order geometric properties.

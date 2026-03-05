@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Projects & Miscellany",
+    "section": "",
+    "text": "No matching items"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Pablo Bustillo Vazquex",
+    "section": "",
+    "text": "I am a PhD student in Mathematics at Northwestern University. My research primarily focuses on higher category theory, homotopy type theory, and topological quantum field theory (TQFT)."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Pablo Bustillo Vazquex",
+    "section": "Education",
+    "text": "Education\nNorthwestern University | Chicago, IL | PhD in Mathematics | 2022 - (expected) 2027\nUniversity of Cambridge | Cambridge, UK | MASt in Pure Mathematics (Part III) | 2019 - 2020\nÉcole Normale Supérieure (ENS) | Paris, France | Diplôme de l’ENS in Mathematics and Physics, Bachelor’s in Mathematics, Bachelor’s in Physics | 2017-2022\nRésumé available on request."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Pablo Bustillo Vazquex",
+    "section": "Research Interests",
+    "text": "Research Interests\n\n\\((\\infty,n)\\)-Categories with Adjoints: Since Baez-Dolan (Baez and Dolan 1995) first formulated the Cobordism Hypothesis, a great deal of research has focused on formalizing the theory of \\((\\infty,n)\\)-categories with adjoints. In 2009, Lurie (Lurie 2009) sketched a proof of this Hypothesis which opened many directions of research. In a recent paper, I prove a statement first claimed by Lurie in this paper, and later formalized as a conjecture in (Brochier et al. 2021), which characterizes the \\(\\mathcal{E}_n\\)-algebras which form \\((n+1)\\)-dimensional TQFTs and those that form invertible TQFTs.\nManifold Topology: TQFTs can be seen as a universal way to build topological invariants of manifolds. A lot of my work revolve around understanding how manifold topology interact with algebra.\nStatistical Manifold Learning and the AI ‘Black Box’: In recent work, I am studying how to design spectral statistical estimators of geometric properties of manifolds and stratified manifolds (such as scalar curvature, stratifications,…). The design of these estimators is tied to the memory and compute limits of modern GPUs. Studying Large Language Models setting offers interesting new order of magnitudes compared to usual applications of Manifold Learning, such as DNA or image analysis: ability to generate as many data points as desired, very high external dimensions,… This changes the landscape of what is feasible and computable as a statisical estimator. This work aims to fill this gab by pushing towards estimating higher order geometric properties."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "The Three F’s for Bicategories I: Localization by Fractions is Exact | Joint work with D. Pronk and M. Szyld | Download PDF arXiv:2112.00205\n\nAbstract: We study the interaction between the notions of filteredness, fractions and fibrations in the theory of bicategories, generalizing classical results for categories. We give an explicit formula for filtered pseudo-colimits of categories indexed by a bicategory, and we use it to compute the hom-categories of a bicategory of fractions. As a consequence, we show that the canonical pseudo-functor into a bicategory of fractions is exact.\n\n\n\nShow PDF Preview\n\n\n\nIt appears you don’t have a PDF plugin for this browser. No biggie, you can click here to download the PDF file.\n\n\n\nFully-Dualizable and Invertible \\(\\mathcal{E}_n\\)-Algebras Download PDF\n\nAbstract: We prove a conjecture of Brochier, Jordan, Safronov, and Snyder (Brochier et al. 2021), first formulated by Lurie (Lurie 2009), characterizing fully-dualizable and invertible \\(\\mathcal{E}_n\\)-algebras viewed as objects in the higher Morita category \\(\\mathbf{Mor}_n(\\mathcal{V})\\) (Lurie 2009; Scheimbauer 2014; Haugseng 2017, 2023). In other words, we characterize those \\(\\mathcal{E}_n\\)-algebras which give rise to \\((n+1)\\)-dimensional topological quantum field theories (TQFT), and those which give rise to invertible theories.\n\n\n\nShow PDF Preview\n\n\n\nIt appears you don’t have a PDF plugin for this browser. No biggie, you can click here to download the PDF file."
+  },
+  {
+    "objectID": "research.html#selected-papers-preprints",
+    "href": "research.html#selected-papers-preprints",
+    "title": "Research",
+    "section": "",
+    "text": "The Three F’s for Bicategories I: Localization by Fractions is Exact | Joint work with D. Pronk and M. Szyld | arXiv:2112.00205\n\nAbstract: We study the interaction between the notions of filteredness, fractions and fibrations in the theory of bicategories, generalizing classical results for categories. We give an explicit formula for filtered pseudo-colimits of categories indexed by a bicategory, and we use it to compute the hom-categories of a bicategory of fractions. As a consequence, we show that the canonical pseudo-functor into a bicategory of fractions is exact.\n\nFully-Dualizable and Invertible \\(\\mathcal{E}_n\\)-Algebras Download PDF\n\nAbstract: We prove a conjecture of Brochier, Jordan, Safronov, and Snyder (Brochier et al. 2021), first formulated by Lurie (Lurie 2009), characterizing fully-dualizable and invertible \\(\\mathcal{E}_n\\)-algebras viewed as objects in the higher Morita category \\(\\mathbf{Mor}_n(\\mathcal{V})\\) (Lurie 2009; Scheimbauer 2014; Haugseng 2017, 2023). In other words, we characterize those \\(\\mathcal{E}_n\\)-algebras which give rise to \\((n+1)\\)-dimensional topological quantum field theories (TQFT), and those which give rise to invertible theories.\n\n\n\nShow PDF Preview\n\n\n\nIt appears you don’t have a PDF plugin for this browser. No biggie, you can click here to download the PDF file."
+  },
+  {
+    "objectID": "research.html#active-projects",
+    "href": "research.html#active-projects",
+    "title": "Research",
+    "section": "Active Projects",
+    "text": "Active Projects\n\nHigher Brauer Groups\n\n\nUnivalent Bordism Categories\n\n\nSpectral Statistical Manifold Learning and LLMs\n(Joint work with A. Karmakar) Starting from a set of sampled datapoints lying close to a (stratified) manifold, we are designing GPU-friendly approximation to the eigenspectrum of the Laplace-Beltrami operator using variable-bandwith kernels. Using these sepctrum, we are designing estimators to probe the geometry of the underlying space. This pipeline is then applied to the study of LLM activation vectors."
+  },
+  {
+    "objectID": "research.html#past-projects-and-notes",
+    "href": "research.html#past-projects-and-notes",
+    "title": "Research",
+    "section": "Past Projects and Notes",
+    "text": "Past Projects and Notes"
+  },
+  {
+    "objectID": "research.html#past-projects-and-miscelleanous-notes",
+    "href": "research.html#past-projects-and-miscelleanous-notes",
+    "title": "Research",
+    "section": "Past Projects and Miscelleanous Notes",
+    "text": "Past Projects and Miscelleanous Notes\n\nA Coherence Theorem for \\((1,1)\\)-Calculus of Fractions"
+  },
+  {
+    "objectID": "research.html#papers-preprints",
+    "href": "research.html#papers-preprints",
+    "title": "Research",
+    "section": "",
+    "text": "The Three F’s for Bicategories I: Localization by Fractions is Exact | Joint work with D. Pronk and M. Szyld | Download PDF arXiv:2112.00205\n\nAbstract: We study the interaction between the notions of filteredness, fractions and fibrations in the theory of bicategories, generalizing classical results for categories. We give an explicit formula for filtered pseudo-colimits of categories indexed by a bicategory, and we use it to compute the hom-categories of a bicategory of fractions. As a consequence, we show that the canonical pseudo-functor into a bicategory of fractions is exact.\n\n\n\nShow PDF Preview\n\n\n\nIt appears you don’t have a PDF plugin for this browser. No biggie, you can click here to download the PDF file.\n\n\n\nFully-Dualizable and Invertible \\(\\mathcal{E}_n\\)-Algebras Download PDF\n\nAbstract: We prove a conjecture of Brochier, Jordan, Safronov, and Snyder (Brochier et al. 2021), first formulated by Lurie (Lurie 2009), characterizing fully-dualizable and invertible \\(\\mathcal{E}_n\\)-algebras viewed as objects in the higher Morita category \\(\\mathbf{Mor}_n(\\mathcal{V})\\) (Lurie 2009; Scheimbauer 2014; Haugseng 2017, 2023). In other words, we characterize those \\(\\mathcal{E}_n\\)-algebras which give rise to \\((n+1)\\)-dimensional topological quantum field theories (TQFT), and those which give rise to invertible theories.\n\n\n\nShow PDF Preview\n\n\n\nIt appears you don’t have a PDF plugin for this browser. No biggie, you can click here to download the PDF file."
+  }
+]
