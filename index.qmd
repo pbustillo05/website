@@ -1,0 +1,28 @@
+---
+title: "Pablo"
+image: profile.jpg # Add a photo of yourself to the root folder named profile.jpg
+about:
+  template: trestles
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/pbustillo05
+---
+
+I am a PhD student in Mathematics at Northwestern University. 
+
+My research primarily focuses on higher category theory, homotopy type theory, and topological quantum field theory (TQFT). I am particularly interested in the formal structures underlying these fields and their applications. 
+
+## Education
+
+**Northwestern University** | Chicago, IL
+PhD in Mathematics | Expected 2026
+
+**École Normale Supérieure (ENS)** | Paris, France
+Mathematics | Major (Ranked 1st in entrance examination)
+
+## Research Interests
+
+* $(\infty,n)$-categories
+* Topological Quantum Field Theories
+* AI and Manifold Learning
