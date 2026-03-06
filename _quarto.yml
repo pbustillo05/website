@@ -9,8 +9,10 @@ website:
         text: Home
       - href: research.qmd
         text: Research
+      - href: teaching.qmd
+        text: Teaching
       - href: blog.qmd
-        text: Projects
+        text: Miscellaneous
     right:
       - icon: linkedin
         href: www.linkedin.com/in/pablo-bustillo-vazquez
