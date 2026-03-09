@@ -26,7 +26,7 @@ This pipeline is then applied to the study of LLM activation vectors.
 ## Papers & Preprints
 
 **Fully-Dualizable and Invertible $\mathcal{E}_n$-Algebras**
-[Download PDF](pdfs/alpha.pdf){.btn .btn-primary .btn-sm role="button"}
+[Download PDF](pdfs/En_characterization.pdf){.btn .btn-primary .btn-sm role="button"} [arXiv:2603.05688](https://arxiv.org/abs/2603.05688)
 
 > *Abstract:* We prove a conjecture of Brochier, Jordan, Safronov, and Snyder [@BJSS21], first formulated by Lurie [@Lur09a],
 characterizing fully-dualizable and invertible $\mathcal{E}_n$-algebras viewed as objects in the higher Morita category $\mathbf{Mor}_n(\mathcal{V})$ [@Lur09a; @Sch14; @Hau17; @Hau23].
@@ -35,12 +35,12 @@ In other words, we characterize those $\mathcal{E}_n$-algebras which give rise t
 <details>
   <summary class="pdf-toggle">Show PDF Preview</summary>
   <object 
-    data="pdfs/alpha.pdf#view=FitH&scrollbar=0&toolbar=1" 
+    data="pdfs/En_characterization.pdf#view=FitH&scrollbar=0&toolbar=1" 
     type="application/pdf" 
     width="100%" 
     height="800px">
     <p>It appears you don't have a PDF plugin for this browser. 
-       No biggie, you can <a href="pdfs/alpha.pdf">click here to download the PDF file.</a></p>
+       No biggie, you can <a href="pdfs/En_characterization.pdf">click here to download the PDF file.</a></p>
   </object>
 </details>
 
