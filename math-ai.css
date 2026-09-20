@@ -1,0 +1,81 @@
+/* Styles scoped to the Math & AI page; the site's Quarto theme supplies colors. */
+.math-ai-page {
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+.math-ai-page > p {
+  max-width: 76ch;
+}
+
+.math-ai-notes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1.6rem 0;
+  padding: 1.2rem 1.35rem;
+  border-left: 3px solid var(--bs-primary, #2780e3);
+  background: rgba(128, 128, 128, 0.06);
+}
+
+.math-ai-note p {
+  margin-bottom: 0.4rem;
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+
+.math-ai-note p:first-child {
+  font-size: 1rem;
+}
+
+.math-ai-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.math-ai-actions p {
+  margin: 0;
+}
+
+.math-ai-open {
+  display: inline-block;
+  padding: 0.55rem 1rem;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.math-ai-frame {
+  display: block;
+  width: 100%;
+  height: 820px;
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 6px;
+  background: #050b15;
+}
+
+.math-ai-method {
+  max-width: 85ch;
+  margin: 1.5rem 0 2.5rem;
+}
+
+.math-ai-method summary {
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 760px) {
+  .math-ai-notes {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .math-ai-frame {
+    height: 760px;
+  }
+}
