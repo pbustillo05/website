@@ -1,0 +1,76 @@
+---
+title: "Math & AI"
+subtitle: "An experimental reading companion"
+toc: false
+page-layout: full
+css: math-ai.css
+---
+
+::: {.math-ai-page}
+
+I put this together to explore public writing about mathematics and artificial
+intelligence. Each dot represents an argument identified in a source; select one
+to read its summary, qualifications, and attribution, then follow the link to the
+original text.
+
+::: {.math-ai-notes role="note" aria-label="Limitations of this experiment"}
+
+::: {.math-ai-note}
+**AI-generated**
+
+The summaries are AI-generated, and the interface was built with AI assistance.
+Summaries may misread a source or attribute a view incorrectly. Check the original
+before quoting or citing a position.
+:::
+
+::: {.math-ai-note}
+**Only about 11% of variance**
+
+The three PCA axes retain **11.37%** of the embedding variance. Most information
+is lost in this view: nearby dots can be misleading, and similarity does not
+imply agreement.
+:::
+
+::: {.math-ai-note}
+**Likely incomplete**
+
+Both the selection of sources and the extracted arguments are likely incomplete.
+This is a snapshot of a selected bibliography, not a representative survey or an
+authoritative account of anyone's views.
+:::
+
+:::
+
+::: {.math-ai-actions}
+[Open the full explorer](math-ai/explorer.html){.math-ai-open}
+
+[Send a correction or suggest a source](mailto:pbustillo@u.northwestern.edu?subject=Math%20%26%20AI%20collection)
+:::
+
+```{=html}
+<iframe class="math-ai-frame" src="math-ai/explorer.html" title="Interactive map of AI-generated arguments about mathematics and AI" loading="lazy"></iframe>
+```
+
+<details class="math-ai-method">
+<summary>About the collection and the map</summary>
+
+The **20 September 2026** snapshot contains **1,214 argument occurrences across
+120 works**, from a bibliography of 121 entries. One partial preview is excluded.
+An argument may occur in several works, and a single author may contribute many
+arguments. These counts do not measure the prevalence of an opinion.
+
+The map applies centered principal component analysis to 384-dimensional argument
+embeddings. Its first three components explain 4.57%, 3.66%, and 3.14% of the
+variance. The axes have no established philosophical interpretation. The
+related-arguments list uses similarity in all 384 dimensions; filters leave the
+original projection unchanged. Point colors use the first topic tag, although
+arguments can have several topics.
+
+The public explorer presents AI-generated interpretations and links to the sources.
+Full source texts and the collected evidence quotations are not republished here.
+The original writings remain subject to their authors' rights. Inclusion does not
+imply endorsement of this project or its summaries.
+
+</details>
+
+:::

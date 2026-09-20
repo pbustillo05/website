@@ -1,5 +1,7 @@
 project:
   type: website
+  resources:
+    - math-ai/
 
 website:
   title: "Pablo Bustillo Vazquez"
@@ -11,6 +13,8 @@ website:
         text: Research
       - href: teaching.qmd
         text: Teaching
+      - href: math-ai.qmd
+        text: Math & AI
       - href: blog.qmd
         text: Miscellaneous
     right:
